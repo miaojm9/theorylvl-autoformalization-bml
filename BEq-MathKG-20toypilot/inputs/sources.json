@@ -1,0 +1,139 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "notes_read": [
+    "BEq+.md",
+    "Group Overleaf Notes & Paper.md",
+    "MathKG.md"
+  ],
+  "explorer": {
+    "source": "$HOME/Documents/BruinML/Theory Autoformalization/MathKGVisualization/MathKG-Network.html",
+    "sha256": "cf33941f0b5db101624915cea73d2006ff5b1bb39a4b06b0dd9f031113b0dac4",
+    "nodes": 364,
+    "embedded_edges_payload": null,
+    "catalog_sha256": "5467ae215cd771c0d7a5a879d9c59ee48b9f1b1f54ac36f33d8a2b79a3afcf72"
+  },
+  "benchmark": {
+    "repository": "PAug/ProofNetVerif",
+    "revision_displayed": "91183e5b12d64374827bf2782db629b5b0f8f319",
+    "split": "valid",
+    "source": "https://huggingface.co/datasets/PAug/ProofNetVerif",
+    "retrieval": "First 100 displayed rows, zero indexed. The viewer flattens whitespace. The commit is the one shown on the dataset file page. The downloaded Parquet bytes were unavailable.",
+    "snapshot_sha256": "e4154dd7dc85041aa874f94d948d7a4d31aa1bc5c6970a8e542cd538fddddc7a"
+  },
+  "beq_plus": {
+    "source": "https://github.com/augustepoiroux/LeanInteract/blob/main/examples/beq_plus.py",
+    "consulted_web_transcription_sha256": "58a07e2c385923713e53bac676da38b9a06a4b26d9386a315a02bbcd1d5c7ade",
+    "checkout_revision": null,
+    "used_checker_revision": null,
+    "documented_lean": "v4.8.0",
+    "documented_timeout_per_proof_s": 60
+  },
+  "mathkg": {
+    "requested_tag": "v1.0",
+    "edge_file": "outputs/experiments/exp_04302026_0611_mathlib_fundamentals_verified_364n/mathkg_clean.json",
+    "edge_revision_used": null
+  },
+  "setup_attempts": [
+    {
+      "command": [
+        "git",
+        "ls-remote",
+        "https://github.com/augustepoiroux/LeanInteract.git",
+        "HEAD"
+      ],
+      "exit": 128,
+      "stdout": "",
+      "stderr": "fatal: unable to access 'https://github.com/augustepoiroux/LeanInteract.git/': Could not resolve host: github.com\n"
+    },
+    {
+      "command": [
+        "curl",
+        "-fsSI",
+        "--max-time",
+        "8",
+        "https://github.com/leanprover/lean4/releases/download/v4.8.0/lean-4.8.0-darwin_aarch64.tar.zst"
+      ],
+      "exit": 6,
+      "stdout": "",
+      "stderr": "curl: (6) Could not resolve host: github.com\n"
+    },
+    {
+      "command": [
+        "curl",
+        "-fsSI",
+        "--max-time",
+        "8",
+        "https://raw.githubusercontent.com/sarehnabi/mathagent/v1.0/outputs/experiments/exp_04302026_0611_mathlib_fundamentals_verified_364n/mathkg_clean.json"
+      ],
+      "exit": 6,
+      "stdout": "",
+      "stderr": "curl: (6) Could not resolve host: raw.githubusercontent.com\n"
+    },
+    {
+      "command": [
+        "lean",
+        "--version"
+      ],
+      "exit": null,
+      "error": "[Errno 2] No such file or directory: 'lean'"
+    },
+    {
+      "command": [
+        "lake",
+        "--version"
+      ],
+      "exit": null,
+      "error": "[Errno 2] No such file or directory: 'lake'"
+    },
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/private/tmp/pilot-upstream-beq-plus.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/private/tmp/pilot-upstream-beq-plus.py\", line 33, in <module>\n    from datasets import load_dataset\nModuleNotFoundError: No module named 'datasets'\n"
+    }
+  ],
+  "approval": "The request for the official Lean 4.8.0 binary download outside the restricted shell was rejected. Sandbox approval is disabled.",
+  "runtime_search": "No lean, lake, olean database, prepared Mathlib tree, or mathkg_clean.json found in the local tool, workspace, dependency and download locations examined.",
+  "browser": "Standalone HTML bytes were read from disk and rendered with their file URL in macOS WebKit. The in-app browser host was unavailable and standalone headless Chrome exited with SIGABRT.",
+  "paper": "https://aclanthology.org/2025.emnlp-main.907/",
+  "motivating_example": {
+    "sampled": false,
+    "reason": "The primes 5 modulo 6 example does not appear in the 100-row selection frame.",
+    "catalog_matches": [
+      {
+        "id": "def_nt_001",
+        "name": "Prime Number",
+        "lean4_mathlib_name": "Nat.Prime"
+      },
+      {
+        "id": "def_nt_004",
+        "name": "Modular Congruence",
+        "lean4_mathlib_name": "Nat.ModEq"
+      },
+      {
+        "id": "thm_nt_011",
+        "name": "Dirichlet's Theorem on Primes in APs",
+        "lean4_mathlib_name": "Nat.setOf_prime_and_eq_mod_infinite"
+      }
+    ],
+    "edge_coverage": "Unknown without the released adjacency records. A concept match is not a path or a proof."
+  },
+  "supplied_json": {
+    "path": "$HOME/Library/Containers/com.apple.Arabesque/Data/Downloads/mathlib_fundamentals_verified.json",
+    "sha256": "88eba5422424315b22549d489e827f9e8b4e9e26214ee470257199c52ac9082d",
+    "container": "array of declaration records",
+    "nodes": 364,
+    "equals_embedded_catalog": true,
+    "edges": null
+  },
+  "offline_typesetting": "Pandoc 3.1.1 rendered the frozen English statements as inline MathML. Original English and TeX remain in the manifest and inspector.",
+  "mathlib_reproduction_target": {
+    "tag": "v4.8.0",
+    "commit": "b5eba595428809e96f3ed113bc7ba776c5f801ac",
+    "source": "https://github.com/leanprover-community/mathlib4/releases/tag/v4.8.0",
+    "used_for_this_run": false
+  }
+}

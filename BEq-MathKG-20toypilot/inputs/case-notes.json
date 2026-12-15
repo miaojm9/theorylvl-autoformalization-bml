@@ -1,0 +1,22 @@
+{
+  "V0001":["Extending a continuous function","The candidate still asks for a continuous extension agreeing on the closed set. It reverses the pointwise equality and reorders the arguments."],
+  "V0003":["No integer solution","Negating the existence of a solution is the same mathematical claim as requiring inequality for every pair of integers."],
+  "V0004":["Nilpotence in a quotient ring","The candidate assumes a power of an arbitrary ideal is zero. The informal problem asks to establish nilpotence for a particular ideal in a modular ring."],
+  "V0005":["Separating closed sets","The candidate imposes compactness on the entire Hausdorff space. The source singles out compactness of A in a completely regular space. Its output conditions also differ."],
+  "V0006":["Continuity of a minimum","The candidate requires a preorder on the domain X. The stated order and order topology belong to the codomain Y."],
+  "V0008":["A countably generated vector space","The benchmark labels this faithful. Both discuss countability of independent systems in a countably spanned space. Compare the arbitrary scalar field and indexed family in R with the real field and subsets in C."],
+  "V0009":["Solvability of a subgroup","The candidate reverses the implication. For example, the trivial subgroup of the nonsolvable alternating group A₅ is solvable."],
+  "V0010":["Uniform continuity on a bounded set","The candidate drops boundedness of E, asks for global uniform continuity, and changes the image conclusion to failure of an upper bound."],
+  "V0011":["Constant modulus","A constant complex function need not equal its real modulus. The function with constant value i has modulus 1."],
+  "V0012":["Regularity of a product factor","The prediction uses a different regularity predicate and omits the reference's explicit dependent family of topological spaces. Its Lean elaboration needs a separate check."],
+  "V0013":["A witness in the intersection","The reference asks for one point in every Gₙ. The candidate asks for nonemptiness of their intersection and supplies openness and density as separate hypotheses."],
+  "V0014":["A convergent subsequence","The candidate introduces an unrelated sequence p_l and filter l. It omits the relation between the convergent subsequence and p."],
+  "V0016":["An irreducible polynomial","The reference constructs a polynomial from the shifted power (X + 2)^p and its coefficients. The candidate substitutes an expression in constants and changes the divisor condition."],
+  "V0017":["Three sums of two squares","The reference allows six witnesses for the three representations. The candidate requires three shared witnesses, coupling the representations."],
+  "V0018":["Divisibility for odd numbers","The two signatures differ by parentheses around the right operand of divisibility. This is a useful positive control once elaboration succeeds."],
+  "V0024":["A constant real part","The benchmark labels this faithful. Compare pairwise equality in the reference with existence of a common complex value in the candidate, and inspect their differentiability hypotheses."],
+  "V0028":["Regular factors of a product","Both quantify over the indexed family and assert regularity of each factor from regularity of the product and nonemptiness of all factors. The candidate reorders hypotheses."],
+  "V0033":["Roots of x² = 1","The alternatives 1 and −1 switch order. The published positive label is retained, including the different universe notation in the signatures."],
+  "V0044":["Injective reindexing","The benchmark labels the candidate faithful. The reference allows an arbitrary topological space and the prediction specializes to real sequences. This makes the scope of the gold judgment worth discussing."],
+  "V0045":["Polynomial irreducibility over ℚ","The candidate writes coefficient embeddings with Polynomial.C and qualifies the indeterminate X. Both intend the same rational polynomial."]
+}

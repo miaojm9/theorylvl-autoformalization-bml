@@ -1,0 +1,20 @@
+{
+  "V0011": [
+    "import Mathlib open Complex Filter Function Metric Finset open scoped BigOperators Topology",
+    "theorem exercise_1_13c {f : ℂ → ℂ} (Ω : Set ℂ) (a b : Ω) (h : IsOpen Ω) (hf : DifferentiableOn ℂ f Ω) (hc : ∃ (c : ℝ), ∀ z ∈ Ω, abs (f z) = c) : f a = f b :=",
+    "theorem dummy (f : ℂ → ℂ) {s : Set ℂ} (hs : IsOpen s) (hf : AnalyticOn ℂ f s) : (∀ z ∈ s, abs (f z) = c) → (∀ z ∈ s, f z = c) := sorry",
+    "false"
+  ],
+  "V0012": [
+    "import Mathlib open Filter Set TopologicalSpace open scoped Topology",
+    "theorem exercise_32_2b {ι : Type*} {X : ι → Type*} [∀ i, TopologicalSpace (X i)] (h : ∀ i, Nonempty (X i)) (h2 : RegularSpace (Π i, X i)) : ∀ i, RegularSpace (X i) :=",
+    "theorem dummy [∀ α, Nonempty (X α)] (h : IsRegular (∀ a, X a)) (a : α) : IsRegular (X a) := sorry",
+    "false"
+  ],
+  "V0044": [
+    "import Mathlib open Filter Real Function open scoped Topology",
+    "theorem exercise_2_12a {α : Type*} [TopologicalSpace α] (f : ℕ → ℕ) (p : ℕ → α) (a : α) (hf : Injective f) (hp : Tendsto p atTop (𝓝 a)) : Tendsto (λ n => p (f n)) atTop (𝓝 a) :=",
+    "theorem dummy {p : ℕ → ℝ} {f : ℕ → ℕ} (hf : Function.Injective f) (h : Tendsto p atTop (𝓝 a)) : Tendsto (fun k => p (f k)) atTop (𝓝 a) := sorry",
+    "true"
+  ]
+}
