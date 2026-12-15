@@ -4,7 +4,7 @@ The motivation for this pilot is to get some sense of whether our proposal of us
 
 Selected 20 validation pairs in dataset order, 10 faithful and 10 incorrect. On the 16 pairs with comparable completed outcomes, released BEq+ accepted four of nine faithful translations and none of seven incorrect ones. Ordinary lookup and one-hop MathKG lookup each recovered **0 of 5** faithful misses. Both kept all four baseline acceptances, and neither introduced a false acceptance. Hence, cannot conclude that a larger graph or another proof search improves on BEq+.
 
-[Open the case report](run1/index.html) · [20 rows](run1/results.csv) · [Counts and IDs](run1/summary.json) · [Lean files](run1/evidence/) · [Runtime versions](run1/raw/provenance.json) · [Rules](PLAN.md)
+[Open the case report](run1/results-visualization.html) · [20 rows](run1/results.csv) · [Counts and IDs](run1/summary.json) · [Lean files](run1/evidence/) · [Runtime versions](run1/raw/provenance.json) · [Rules](PLAN.md)
 
 ## Reproduce
 
