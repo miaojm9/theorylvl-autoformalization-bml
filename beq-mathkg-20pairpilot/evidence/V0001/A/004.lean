@@ -1,0 +1,2 @@
+theorem reformulated_theorem {E : Set ℝ} (hE : IsClosed E) {f : ℝ → ℝ} (hf : ContinuousOn f E) : ∃ g : ℝ → ℝ, Continuous g ∧ ∀ x ∈ E, g x = f x := byall_goals intros
+first | ((all_goals try tauto) ; (all_goals try simp_all_arith!) ; (all_goals try exact? using this)) | (all_goals ((try tauto) ; (try simp_all_arith!) ; (try exact? using this)))
