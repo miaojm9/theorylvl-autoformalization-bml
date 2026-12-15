@@ -1,0 +1,87 @@
+{
+  "counts": {
+    "files_verified": 631,
+    "primary_requests": 210,
+    "supplement_requests": 105,
+    "A_timeouts": 3,
+    "sanity_calls": 28,
+    "sanity_errors": 28,
+    "B_lookups": 15,
+    "B_neighbors": 0,
+    "B_selected": 45,
+    "B_trials": 144,
+    "B_unresolved": 144,
+    "B_main_trials": 114,
+    "C_lookups": 15,
+    "C_neighbors": 120,
+    "C_selected": 38,
+    "C_trials": 122,
+    "C_unresolved": 121,
+    "C_main_trials": 106,
+    "local_replays": 8,
+    "C_timeout": 1
+  },
+  "metrics": {
+    "A": {
+      "completed_outcomes": 16,
+      "common": 16,
+      "faithful": 9,
+      "TP": 4,
+      "FP": 0,
+      "precision": 1.0,
+      "recall": 0.4444444444444444
+    },
+    "B": {
+      "completed_outcomes": 19,
+      "common": 16,
+      "faithful": 9,
+      "TP": 4,
+      "FP": 0,
+      "precision": 1.0,
+      "recall": 0.4444444444444444
+    },
+    "C": {
+      "completed_outcomes": 18,
+      "common": 16,
+      "faithful": 9,
+      "TP": 4,
+      "FP": 0,
+      "precision": 1.0,
+      "recall": 0.4444444444444444
+    }
+  },
+  "common_ids": [
+    "V0001",
+    "V0003",
+    "V0004",
+    "V0005",
+    "V0006",
+    "V0009",
+    "V0010",
+    "V0013",
+    "V0016",
+    "V0017",
+    "V0018",
+    "V0024",
+    "V0028",
+    "V0033",
+    "V0044",
+    "V0045"
+  ],
+  "recovery": {
+    "ordinary_only": [],
+    "graph_only": [],
+    "both": [],
+    "neither": [
+      "V0001",
+      "V0003",
+      "V0024",
+      "V0033",
+      "V0044"
+    ]
+  },
+  "new_incorrect": {
+    "B": [],
+    "C": []
+  }
+}
